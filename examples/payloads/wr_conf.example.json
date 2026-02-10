@@ -1,0 +1,12 @@
+{
+  "operation_id": "5f5b5c5c-5f5b-5c5c-5f5b-5c5c5f5b5c5c",
+  "entities_to_display": [],
+  "wait_full_response": true,
+  "date_from": "2024-01-15",
+  "product_types": "accounts,portfolios,cards",
+  "default_login": "",
+  "default_login_entity_country": "",
+  "token": "",
+  "psd2": true,
+  "nonpsd2": true
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Wealth Reader – Agent Docs",
+  "description": "Playbook y guías (iframe + OAuth) para que agentes LLM integren Wealth Reader correctamente.",
+  "excludeFolders": [
+    "openapi",
+    "node_modules",
+    "dist",
+    "build",
+    "coverage",
+    ".git",
+    ".github"
+  ],
+  "excludeFiles": [
+    "openapi.json"
+  ],
+  "rules": [
+    "Distingue flujos: iframe/widget vs OAuth. No inventes pasos; usa la guía correcta.",
+    "No reintentes errores de credenciales. Reintenta solo casos temporales (p.ej. mantenimiento).",
+    "Si el rango de fechas es grande, anticipa 2FA/OTP y mayor latencia; ajusta expectativas."
+  ]
+}
